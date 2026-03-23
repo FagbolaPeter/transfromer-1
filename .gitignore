@@ -1,0 +1,12 @@
+venv311/
+*.pt
+*.pth
+opus_books_weights/
+cache/
+runs/
+__pycache__/
+*.pyc
+*.dll
+*.lib
+.ipynb_checkpoints/
+tokenizer_*.json
